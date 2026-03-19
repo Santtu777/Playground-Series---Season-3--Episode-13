@@ -1,0 +1,6 @@
+{
+  "title": "Disease Diagnosis Prediction",
+  "summary": "Classifies 16 infectious diseases from 64 binary symptom indicators using a stacking ensemble of Random Forest, LightGBM, and SVC, achieving ~39.6% accuracy via RepeatedStratifiedKFold cross-validation.",
+  "tags": ["python", "machine-learning", "classification", "ensemble", "stacking", "lightgbm", "catboost", "xgboost", "scikit-learn", "pandas", "jupyter", "kaggle"],
+  "demo": null
+}
